@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Cortex Debug (NuttX)",
+            "cwd": "${workspaceRoot}",
+            "executable":"/home/subro2k48/demo/nuttxspace/nuttx/nuttx",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "openocd",
+            // "gdbPath": "/usr/bin/gdb-multiarch",
+            "device": "stm32f1x",
+            "showDevDebugOutput": "raw",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32f1x.cfg"
+            ],
+            "preLaunchCommands": [
+                "monitor reset halt"
+            ],
+            "preLaunchTask": "Build"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.enhancedColorization": "enabled",
+    "ctags.languages": [
+        "Kconfig",
+        "Make"
+    ],
+    "nuttx.checkPatch": true,
+    "nuttx.checkPatchPath": "${workspaceFolder}/nuttx/tools/checkpatch.sh",
+    "nuttx.configureScriptPath": "${workspaceFolder}/nuttx/tools/configure.sh",
+}
